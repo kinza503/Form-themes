@@ -1,0 +1,186 @@
+/* 🌸 Pastel Theme: Cute, Playful, Professional */
+
+/* Pastel palette + fonts */
+:root {
+  --pastel-pink: #f7c6d9;
+  --pastel-lavender: #d8c7f7;
+  --pastel-peach: #ffd6a5;
+  --pastel-mint: #b9fbc0;
+  --pastel-blue: #D34E4E;
+  --pastel-yellow: #fff7a5;
+  --pastel-lilac: #e0bbf7;
+
+  --text: #4b4b4b;
+  --muted: #3F9AAE;
+  --error: #e11d48;
+  --success: #10b981;
+
+  --font-cute: "Comic Sans MS", sans-serif;
+}
+
+/* Animated pastel background */
+body {
+  background: linear-gradient(
+    135deg,
+    var(--pastel-pink),
+    var(--pastel-lavender),
+    var(--pastel-peach),
+    var(--pastel-mint),
+    var(--pastel-blue),
+    var(--pastel-yellow),
+    var(--pastel-lilac)
+  );
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+  font-family: var(--font-cute);
+  color: var(--text);
+  animation: pastelFlow 20s ease infinite;
+}
+
+@keyframes pastelFlow {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Main form container */
+.container {
+  background: #fff;
+  border: 2px dotted var(--pastel-pink);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 6px 16px rgba(247, 198, 217, 0.25);
+}
+
+/* Section titles */
+legend {
+  font-family: var(--font-cute);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--pastel-blue);
+  padding: 0 8px;
+}
+
+/* Labels */
+label {
+  font-family: var(--font-cute);
+  font-weight: 600;
+  color: var(--muted);
+}
+
+/* Required field asterisk */
+label.required::after {
+  content: " *";
+  color: var(--error);
+  font-weight: bold;
+}
+
+/* Inputs & dropdowns */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="password"],
+select,
+textarea {
+  background: #fff;
+  border: 2px dotted var(--pastel-lavender);
+  border-radius: 12px;
+  padding: 10px 12px;
+  font-size: 1rem;
+  font-family: var(--font-cute);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+textarea {
+  min-height: 120px;
+}
+
+/* Focus state */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--pastel-blue);
+  box-shadow: 0 0 0 4px rgba(160, 196, 255, 0.3);
+}
+
+/* Required input states */
+input[required]:focus,
+select[required]:focus,
+textarea[required]:focus {
+  border-color: var(--pastel-blue);
+  box-shadow: 0 0 0 4px rgba(160, 196, 255, 0.3);
+}
+
+input[required]:invalid,
+select[required]:invalid,
+textarea[required]:invalid {
+  border-color: var(--error);
+  box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.25);
+}
+
+/* Buttons */
+button,
+input[type="submit"],
+.button {
+  background: linear-gradient(
+    90deg,
+    var(--pastel-pink),
+    var(--pastel-lavender),
+    var(--pastel-peach),
+    var(--pastel-mint),
+    var(--pastel-blue),
+    var(--pastel-yellow),
+    var(--pastel-lilac)
+  );
+  border: 2px dotted var(--pastel-pink);
+  border-radius: 999px;
+  padding: 12px 20px;
+  font-weight: 700;
+  font-family: var(--font-cute);
+  color: var(--text);
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(200, 180, 255, 0.3);
+}
+
+/* Validation indicators */
+.valid { color: var(--success); }
+.invalid { color: var(--error); }
+
+/* Print-friendly */
+@media print {
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+  .container {
+    background: #fff !important;
+    border: 1px solid #000 !important;
+    box-shadow: none !important;
+  }
+  button, input[type="submit"] {
+    border: 1px solid #000 !important;
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+}
+html, body {
+  min-height: 100%;
+  background: linear-gradient(
+    135deg,
+    #ffe4ec,
+    #fff1f5,
+    #e8f6ff,
+    #fef6e4
+  ) !important;
+  margin: 0;
+}

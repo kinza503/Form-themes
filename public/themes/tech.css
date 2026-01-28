@@ -1,0 +1,106 @@
+/* Tech: clean blue / robotic / readable neon */
+:root {
+  /* Core backgrounds */
+  --bg: #050812;                 /* deep tech navy */
+  --content-bg: #0b1220;         /* card background */
+  
+  /* Text */
+  --text: #e5edff;               /* soft readable white-blue */
+  --muted: #9fb4d9;              /* labels / hints */
+  
+  /* Accents */
+  --primary: #00e5ff;            /* true neon cyan */
+  --secondary: #3b82f6;          /* calm tech blue */
+  --focus: #38bdf8;              /* input focus */
+  
+  /* Status */
+  --danger: #ff5d5d;
+  --success: #22e3a2;
+  
+  /* Structure */
+  --border: #1e2a44;             /* visible but subtle */
+  --shadow: rgba(0, 229, 255, 0.15);
+  
+  --radius: 12px;
+  --spacing: 16px;
+
+  /* Font */
+  --font: "JetBrains Mono", "IBM Plex Mono", Consolas, monospace;
+}
+
+/* Header */
+header.site-header h1 {
+  letter-spacing: 1px;
+  color: var(--primary);
+  text-shadow: 0 0 12px rgba(0, 229, 255, 0.45);
+}
+
+/* Page background */
+html, body {
+  background: radial-gradient(
+    circle at top,
+    #0b1220 0%,
+    #050812 70%
+  );
+}
+
+/* Main container */
+.container {
+  background: var(--content-bg);
+  border: 1px solid var(--border);
+  box-shadow:
+    0 0 0 1px rgba(0, 229, 255, 0.08),
+    0 0 40px rgba(0, 229, 255, 0.12);
+}
+
+/* Inputs */
+input,
+select,
+textarea {
+  background: #050a18;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--muted);
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--focus);
+  box-shadow:
+    0 0 0 1px var(--focus),
+    0 0 18px rgba(56, 189, 248, 0.5);
+}
+
+/* Password rules panel */
+.password-requirements {
+  background: linear-gradient(
+    135deg,
+    rgba(0, 229, 255, 0.12),
+    rgba(59, 130, 246, 0.12)
+  );
+  border: 1px dashed var(--border);
+}
+
+/* Buttons */
+.btn.primary {
+  background: linear-gradient(
+    135deg,
+    #00e5ff,
+    #3b82f6
+  );
+  color: #050812;
+  border: none;
+  box-shadow:
+    0 0 18px rgba(0, 229, 255, 0.6);
+}
+
+.btn.primary:hover {
+  box-shadow:
+    0 0 26px rgba(0, 229, 255, 0.85);
+  transform: translateY(-1px);
+}

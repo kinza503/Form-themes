@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <!-- Base styles -->
+  <link rel="stylesheet" href="/style.css" />
+  <!-- Dynamic theme link injected by script -->
+  <link id="theme-link" rel="stylesheet" href="">
+  <!-- Print stylesheet (conditionally loaded by script) -->
+  <link id="print-link" rel="stylesheet" href="" media="print">
+</head>
+<body>
+  <header class="site-header no-print">
+    <h1>Registration Form</h1>
+    <p>Fill out your details below. Theme varies, fields remain identical.</p>
+  </header>
+
+  <main class="container">
+    <!-- Success/Error Modals: initially hidden -->
+    <div id="modal-success" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-success-title">
+      <div class="modal-content">
+        <h2 id="modal-success-title">Success</h2>
+        <p>Your registration has been submitted successfully.</p>
+        <button class="btn" data-close-modal>OK</button>
+      </div>
+    </div>
+
+    <div id="modal-error" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-error-title">
+      <div class="modal-content">
+        <h2 id="modal-error-title">Error</h2>
+        <ul id="error-list"></ul>
+        <button class="btn" data-close-modal>Close</button>
+      </div>
+    </div>
+
+    <form id="signupForm" novalidate>
+      <!-- Personal data -->
+      <fieldset>
+        <legend>Personal information</legend>
+
+        <div class="form-group">
+          <label for="firstName"><span>First name</span></label>
+          <input type="text" id="firstName" name="firstName" required minlength="2" />
+          <small class="hint">Required</small>
+        </div>
+
+        <div class="form-group">
+          <label for="lastName"><span>Last name</span></label>
+          <input type="text" id="lastName" name="lastName" required minlength="2" />
+          <small class="hint">Required</small>
+        </div>
+
+        <div class="form-group">
+          <label for="email"><span>Email</span></label>
+          <input type="email" id="email" name="email" required />
+          <small class="hint">Use a valid email</small>
+        </div>
+
+        <div class="form-group">
+          <label for="phone"><span>Phone</span></label>
+          <input type="tel" id="phone" name="phone" required />
+          <small class="hint">Include country code if applicable</small>
+        </div>
+      </fieldset>
+
+      <!-- Location data -->
+     <fieldset>
+  <legend>Location</legend>
+
+  <div class="form-group">
+    <label for="country"><span>Country</span></label>
+    <select id="country" name="country" required>
+      <option value="" disabled selected>Select country</option>
+      <!-- Options will be injected from countries-cities.json -->
+    </select>
+  </div>
+
+  <div class="form-group">
+    <label for="city"><span>City</span></label>
+    <select id="city" name="city" required disabled>
+      <option value="" disabled selected>Select city</option>
+      <!-- Options will be injected based on selected country -->
+    </select>
+  </div>
+</fieldset>
+
+      <!-- Access credentials -->
+      <fieldset>
+        <legend>Access credentials</legend>
+
+        <div class="form-group">
+          <label for="username"><span>Username</span></label>
+          <input type="text" id="username" name="username" required minlength="3" />
+          <small class="hint">Minimum 3 characters</small>
+        </div>
+
+        <div class="form-group password-group">
+          <label for="password"><span>Password</span></label>
+          <input type="password" id="password" name="password" required />
+          <div class="password-requirements">
+            <p>Password must include:</p>
+            <ul>
+              <li id="req-length">At least 8 characters</li>
+              <li id="req-upper">An uppercase letter</li>
+              <li id="req-lower">A lowercase letter</li>
+              <li id="req-number">A number</li>
+              <li id="req-symbol">A symbol</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="confirmPassword"><span>Confirm password</span></label>
+          <input type="password" id="confirmPassword" name="confirmPassword" required />
+          <small class="hint">Must match password</small>
+        </div>
+      </fieldset>
+
+      <!-- Profile bio -->
+      <fieldset>
+        <legend>Profile</legend>
+
+        <div class="form-group">
+          <label for="bio"><span>Bio</span></label>
+          <textarea id="bio" name="bio" rows="5" required placeholder="Share a short bio..."></textarea>
+          <small class="hint">Required</small>
+        </div>
+      </fieldset>
+
+      <div class="form-actions no-print">
+        <button type="submit" class="btn primary">Submit</button>
+        <a id="backToHome" class="btn" href="/index.html">Back to home</a>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer no-print">
+    <small>&copy; 2025 Themed Form System</small>
+  </footer>
+
+  <script src="/script.js" defer></script>
+</body>
+</html>

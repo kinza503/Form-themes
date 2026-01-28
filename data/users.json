@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "USR-1767176529361-57C7",
+      "firstName": "Kinza",
+      "lastName": "Nasir",
+      "email": "232485@students.au.edu.pk",
+      "phone": "03099004483",
+      "country": "Pakistan",
+      "city": "Islamabad",
+      "username": "KINZA",
+      "bio": "DFTGHYUJIUYTGFRDFHUJKIJHGFDFGHJKJHGF",
+      "passwordHash": "$2b$10$VzGe2w.WlBOgKqPrR1wDa.APbXNycZVgYwYJ6CD1STx0JQ7mxERJu",
+      "createdAt": "2025-12-31T10:22:09.361Z"
+    },
+    {
+      "id": "USR-1767190027517-8B1D",
+      "firstName": "Kinza",
+      "lastName": "Nasir",
+      "email": "23485@students.au.edu.pk",
+      "phone": "03099004483",
+      "country": "Oman",
+      "city": "Muscat",
+      "username": "3840169997594",
+      "bio": "jkhfshfhjhhdfvhbhjfsdhjbfsufh avGYFVGY",
+      "passwordHash": "$2b$10$VCelGfJcJL8OuVz3TZWJgO5hYKzW.Msa50x/mrKuZKlbEYApfhgPa",
+      "createdAt": "2025-12-31T14:07:07.562Z"
+    },
+    {
+      "id": "USR-1767191520541-5F64",
+      "firstName": "Kinza",
+      "lastName": "Nasir",
+      "email": "2485@students.au.edu.pk",
+      "phone": "03099004483",
+      "country": "Pakistan",
+      "city": "Islamabad",
+      "username": "123",
+      "bio": "LJUHGHUIHGJHJUIHKJGJIJHKBVJKJLKHVJKIJLKHBJJKJJKJk",
+      "passwordHash": "$2b$10$FiYMFFqdO0ZCM73zuE6efevl7.NJ2O/ZO8YHoE/b2FgVbxTxJjEAO",
+      "createdAt": "2025-12-31T14:32:00.541Z"
+    }
+  ]
+}

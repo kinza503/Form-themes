@@ -1,0 +1,116 @@
+/* Base print layout: A4, high contrast, no blur/glow/glass, no animations */
+/* Applies to all themes; theme print files only set colors/accents */
+
+@page {
+  size: A4;
+  margin: 20mm;
+}
+
+/* Reset visual effects for print */
+* {
+  box-shadow: none !important;
+  text-shadow: none !important;
+  backdrop-filter: none !important;
+  filter: none !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+/* High-contrast base */
+html, body {
+  background: #ffffff !important;
+  color: #000000 !important;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial;
+  font-size: 12pt;
+  line-height: 1.5;
+}
+
+/* Header / footer */
+.print-header {
+  text-align: center;
+  margin-bottom: 12mm;
+  page-break-after: avoid;
+}
+
+.print-header h1 {
+  font-size: 18pt;
+  margin: 0 0 4mm 0;
+  letter-spacing: 0.2px;
+  font-weight: 700;
+}
+
+.print-header .subtitle {
+  font-size: 10pt;
+  color: #000000;
+  margin: 0;
+}
+
+.print-footer {
+  text-align: center;
+  margin-top: 8mm;
+  font-size: 9pt;
+  color: #000000;
+  page-break-before: avoid;
+}
+
+/* Container */
+.container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Form blocks */
+form {
+  display: block;
+}
+
+fieldset {
+  border: 1px solid #000000;
+  padding: 6mm;
+  margin: 0 0 8mm 0;
+  page-break-inside: avoid; /* keep fieldset intact */
+}
+
+legend {
+  font-weight: 700;
+  font-size: 12pt;
+  padding: 0 4mm;
+}
+
+/* Labels and inputs */
+label {
+  display: block;
+  margin: 0 0 3mm 0;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid #000000;
+  background: #ffffff !important;
+  color: #000000 !important;
+  padding: 3mm;
+  margin: 0 0 5mm 0;
+  border-radius: 0; /* avoid rounded corners in print */
+}
+
+/* Page breaks between logical sections for clean pagination */
+fieldset + fieldset {
+  page-break-before: auto;
+}
+
+/* Optional: ensure textarea height is printable */
+textarea {
+  min-height: 30mm;
+}
+
+/* Print-specific tweaks */
+@media print {
+  /* Stabilize typography for print engines */
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}

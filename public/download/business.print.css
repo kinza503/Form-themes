@@ -1,0 +1,36 @@
+/* Business print theme: clean corporate, high contrast blues */
+
+:root {
+  --text: #1a1f2b;      /* business dark text */
+  --accent: #2563eb;    /* corporate blue for headings */
+  --border: #3b82f6;    /* brighter blue for borders */
+}
+
+html, body {
+  color: var(--text) !important;
+}
+
+legend {
+  color: var(--accent) !important;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 2mm;
+}
+
+fieldset {
+  border-color: var(--border) !important;
+}
+
+label {
+  color: var(--text) !important;
+}
+
+input,
+textarea {
+  border-color: var(--border) !important;
+}
+
+.print-header h1,
+.print-header .subtitle,
+.print-footer {
+  color: var(--text) !important;
+}

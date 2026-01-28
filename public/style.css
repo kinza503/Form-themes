@@ -1,0 +1,195 @@
+:root {
+  --bg: #0f1115;
+  --content-bg: #171a21;
+  --text: #e6e6e6;
+  --muted: #b3b3b3;
+  --primary: #3b82f6;
+  --danger: #ef4444;
+  --success: #22c55e;
+  --border: #2a2f3a;
+  --focus: #60a5fa;
+  --shadow: rgba(0,0,0,0.3);
+  --radius: 10px;
+  --spacing: 16px;
+  --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, Noto Sans, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+.site-header, .site-footer {
+  padding: calc(var(--spacing) * 1.5);
+  text-align: center;
+}.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: calc(var(--spacing) * 1.5);
+
+  /* 🚫 Remove dark/glass background bleed */
+  background: #fff; /* solid white card */
+
+  /* 🎀 Replace harsh border with soft pastel dotted edge */
+  border: 2px dotted #f7c6d9; /* pastel pink */
+
+  /* Keep rounded corners */
+  border-radius: var(--radius);
+
+  /* ✨ Replace heavy shadow with subtle pastel shadow */
+  box-shadow: 0 4px 12px rgba(247, 198, 217, 0.25);
+}
+
+
+.theme-selector {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  gap: var(--spacing);
+  align-items: center;
+  margin-bottom: calc(var(--spacing) * 1.5);
+}
+
+.actions {
+  display: flex;
+  gap: var(--spacing);
+  justify-content: center;
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--focus);
+}
+
+.btn.primary {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: white;
+}
+
+form fieldset {
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: calc(var(--spacing) * 1.5);
+  margin-bottom: calc(var(--spacing) * 1.5);
+}
+
+legend {
+  padding: 0 8px;
+  color: var(--muted);
+}
+
+.form-group {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: var(--spacing);
+  align-items: start;
+  margin-bottom: var(--spacing);
+}
+
+.form-group label span {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  background: #111418;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px rgba(96, 165, 250, 0.25);
+}
+
+.hint {
+  color: var(--muted);
+  font-size: 12px;
+  grid-column: 2;
+  margin-top: 4px;
+}
+
+.password-requirements {
+  grid-column: 2;
+  background: rgba(59, 130, 246, 0.1);
+  border: 1px dashed var(--border);
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.password-requirements ul {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+
+.password-requirements li {
+  margin: 4px 0;
+}
+
+.password-group .valid {
+  color: var(--success);
+}
+
+.password-group .invalid {
+  color: var(--danger);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--spacing);
+  justify-content: flex-end;
+  margin-top: calc(var(--spacing) * 1.5);
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  place-items: center;
+  background: rgba(0,0,0,0.5);
+  z-index: 1000;
+}
+
+.modal[aria-hidden="false"] {
+  display: grid;
+}
+
+.modal .modal-content {
+  width: min(540px, 90vw);
+  background: var(--content-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: calc(var(--spacing) * 1.25);
+  box-shadow: 0 10px 32px var(--shadow);
+}
+
+#error-list {
+  margin: 8px 0 16px;
+  padding-left: 18px;
+  color: var(--danger);
+}
+
+.no-print {
+  /* Elements hidden in print.css */
+}

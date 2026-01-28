@@ -1,0 +1,102 @@
+@media print {
+
+  /* -------- Page Setup -------- */
+  @page {
+    size: A4;
+    margin: 18mm;
+  }
+
+  /* -------- Print Reset -------- */
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    backdrop-filter: none !important;
+    filter: none !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  /* -------- Base -------- */
+  html, body {
+    background: #fff7fb !important;
+    color: #6b4a57 !important;
+font-family: "Comic Sans MS", "Comic Neue", "Poppins", "Nunito", Arial, sans-serif;
+
+    font-size: 11.5pt;
+    line-height: 1.6;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* -------- Main Container -------- */
+  .container {
+    background: #fff7fb !important;
+    border: 2pt dotted #f2b6c8 !important;
+    padding: 10mm;
+    border-radius: 6mm;
+  }
+
+  /* -------- Sections -------- */
+  fieldset {
+    border: 1.5pt dotted #f9c5d1 !important;
+    background: #fff1f7 !important;
+    padding: 6mm;
+    margin-bottom: 10mm;
+    border-radius: 5mm;
+    page-break-inside: avoid;
+  }
+
+  /* -------- Section Titles -------- */
+  legend {
+    color: #c05c7e !important;
+    font-weight: 600;
+    font-size: 13pt;
+    padding: 0 4mm 2mm;
+    border-bottom: 1.5pt dotted #f2b6c8;
+    margin-bottom: 6mm;
+  }
+
+  /* -------- Labels -------- */
+  label {
+    color: #7a4a5c !important;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 2mm;
+  }
+
+  /* -------- Inputs -------- */
+  input,
+  textarea,
+  select {
+    background: #ffffff !important;
+    color: #6b4a57 !important;
+    border: 1.5pt dotted #fbcfe8 !important;
+    border-radius: 5mm;
+    padding: 3.5mm 4mm;
+    width: 100%;
+    margin-bottom: 6mm;
+    font-family: "Poppins", sans-serif;
+    font-size: 11pt;
+  }
+
+  textarea {
+    min-height: 26mm;
+    resize: none;
+  }
+
+  /* -------- Required Fields -------- */
+  label.required::after {
+    content: " *";
+    color: #ec4899 !important;
+    font-weight: bold;
+  }
+
+  /* -------- Soft Page Break Control -------- */
+  fieldset,
+  input,
+  textarea,
+  select {
+    page-break-inside: avoid;
+  }
+
+}

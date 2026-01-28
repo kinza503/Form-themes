@@ -1,0 +1,135 @@
+/* 🌟 Luxury Theme: Black & Gold */
+
+:root {
+  --bg: #0b0b0b;
+  --content-bg: #121212;
+  --text: #f2e9d8;
+  --muted: #bfae91;
+  --primary: #c9a227; /* rich gold */
+  --danger: #f87171;
+  --success: #84cc16;
+  --border: #2a2a2a;
+  --focus: #d4af37; /* metallic gold focus */
+  --shadow: rgba(0,0,0,0.6);
+  --radius: 12px;
+  --spacing: 18px;
+  --font: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+}
+
+/* Header */
+header.site-header h1 {
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--primary);
+  text-shadow: 0 0 8px rgba(201,162,39,0.6); /* subtle gold glow */
+}
+
+/* Container */
+.container {
+  background: var(--content-bg);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  padding: calc(var(--spacing) * 1.5);
+  box-shadow: 0 8px 24px rgba(201,162,39,0.15); /* soft golden shadow */
+}
+
+/* Fieldset */
+form fieldset {
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius);
+  padding: calc(var(--spacing) * 1.5);
+  margin-bottom: calc(var(--spacing) * 1.5);
+}
+
+legend {
+  color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Labels */
+label {
+  color: var(--muted);
+  font-weight: 500;
+}
+
+/* Inputs */
+input, select, textarea {
+  width: 100%;
+  padding: 12px 14px;
+  background: #0e0e0e;
+  color: var(--text);
+  border: 1px solid #3a2f16;
+  border-radius: var(--radius);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--focus);
+  box-shadow: 0 0 0 3px rgba(212,175,55,0.4); /* glowing gold focus */
+  outline: none;
+}
+
+/* Buttons */
+.btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: transparent;
+  color: var(--text);
+  padding: 10px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease, border-color 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--focus);
+}
+
+.btn.primary {
+  background: linear-gradient(90deg, #c9a227, #d4af37);
+  color: #0b0b0b;
+  border-color: var(--primary);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(201,162,39,0.3);
+}
+
+.btn.primary:hover {
+  background: linear-gradient(90deg, #d4af37, #c9a227);
+  box-shadow: 0 6px 16px rgba(201,162,39,0.4);
+}
+
+/* Hints & requirements */
+.hint {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.password-requirements {
+  background: rgba(201,162,39,0.1);
+  border: 1px dashed var(--primary);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+/* Modal */
+.modal .modal-content {
+  background: var(--content-bg);
+  border: 1px solid var(--primary);
+  border-radius: var(--radius);
+  padding: calc(var(--spacing) * 1.25);
+  box-shadow: 0 10px 32px rgba(201,162,39,0.25);
+}

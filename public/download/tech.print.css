@@ -1,0 +1,123 @@
+/* ===============================
+   TECH / ROBOTIC PRINT THEME
+   =============================== */
+
+@media print {
+
+  :root {
+    --text: #0f172a;        /* deep slate text */
+    --accent: #0ea5e9;     /* tech cyan/blue */
+    --border: #38bdf8;     /* light neon blue */
+    --bg: #ffffff;
+  }
+
+  @page {
+    size: A4;
+    margin: 16mm;
+  }
+
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    animation: none !important;
+    transition: none !important;
+    filter: none !important;
+  }
+
+  html, body {
+    background: var(--bg) !important;
+    color: var(--text) !important;
+    font-family: "Inter", "Segoe UI", Roboto, system-ui, sans-serif;
+    font-size: 11.5pt;
+    line-height: 1.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Main container */
+  .container {
+    background: #ffffff !important;
+    border: 1.5pt solid var(--border) !important;
+    border-radius: 6pt;
+    padding: 8mm;
+  }
+
+  /* Section blocks */
+  fieldset {
+    border: 1pt solid var(--border) !important;
+    background: #f8fafc !important;
+    padding: 6mm;
+    margin-bottom: 7mm;
+    page-break-inside: avoid;
+  }
+
+  legend {
+    color: var(--accent) !important;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    border-bottom: 2pt solid var(--accent);
+    padding-bottom: 2mm;
+    margin-bottom: 4mm;
+  }
+
+  /* Labels */
+  label {
+    color: var(--text) !important;
+    font-weight: 500;
+    font-size: 9.5pt;
+    margin-bottom: 2mm;
+    display: block;
+  }
+
+  /* Inputs */
+  input,
+  textarea,
+  select {
+    background: #ffffff !important;
+    color: var(--text) !important;
+    border: 1pt solid #94a3b8 !important;
+    border-radius: 4pt;
+    padding: 3mm;
+    width: 100%;
+    margin-bottom: 4mm;
+    font-size: 10pt;
+  }
+
+  /* Required fields */
+  label.required::after {
+    content: " *";
+    color: #ef4444 !important;
+    font-weight: 700;
+  }
+
+  /* Header / Footer (if present) */
+  .print-header h1 {
+    color: var(--accent) !important;
+    font-size: 18pt;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    margin-bottom: 6mm;
+  }
+
+  .print-header .subtitle {
+    color: #475569 !important;
+    font-size: 10pt;
+    margin-bottom: 8mm;
+  }
+
+  .print-footer {
+    color: #64748b !important;
+    font-size: 8.5pt;
+    text-align: center;
+    margin-top: 10mm;
+  }
+
+  /* Hide UI-only elements */
+  .no-print,
+  .glass-btn,
+  .toggle-password,
+  .bg-text {
+    display: none !important;
+  }
+}
